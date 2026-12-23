@@ -1,16 +1,70 @@
 # 👋 Hi, I'm Antonio
 
-> 💡 Full Stack Developer | Mobile-First Expert | Performance Optimization Specialist
 
-### 🚀 Tech Stack & Expertise
+### Cybersecurity Student | Networking | IT Security
 
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://wordpress.org/)
-[![Drupal](https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white)](https://www.drupal.org/)
-[![Mobile](https://img.shields.io/badge/Mobile_First-2C5BB4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://developers.google.com/web/progressive-web-apps)
-[![SEO](https://img.shields.io/badge/SEO_Expert-47A248?style=for-the-badge&logo=googlesearchconsole&logoColor=white)](https://developers.google.com/search)
+Welcome to my GitHub profile! I'm currently studying Cybersecurity at **Texas State Technical College (TSTC)** in Waco, Texas.
 
+I'm developing practical skills in computer networking, network security, and IT infrastructure through hands-on labs and technical projects.
+
+---
+
+## 🎓 Education
+
+**Texas State Technical College (TSTC)**  
+Cybersecurity Program  
+Waco, Texas
+
+---
+
+## 🛠️ Technical Skills
+
+- **Networking:** VLANs, DHCP, Inter-VLAN Routing, TCP/IP
+- **Network Security:** Access Control Lists (ACLs), Network Segmentation
+- **Tools:** Cisco Packet Tracer
+- **IT Skills:** Network Troubleshooting, Network Configuration
+
+---
+
+## 💻 Featured Project
+
+### Cisco Packet Tracer – Cybersecurity Network
+
+Designed and configured an enterprise-style network with three departments:
+
+- IT (VLAN 10)
+- Finance (VLAN 20)
+- HR (VLAN 30)
+
+**Project implementations:**
+- VLAN segmentation
+- DHCP configuration
+- Router-on-a-stick
+- Inter-VLAN routing
+- Extended Access Control Lists (ACLs)
+- Network connectivity and security testing
+
+**Project Repository:** [View Project](YOUR-PROJECT-REPOSITORY-LINK)
+
+---
+
+## 🎯 Current Goals
+
+- Continue developing cybersecurity and networking skills.
+- Build hands-on technical projects.
+- Improve network security and troubleshooting knowledge.
+- Prepare for opportunities in the IT and cybersecurity fields.
+
+---
+
+## 🤝 Connect With Me
+
+- **LinkedIn:** [https://www.linkedin.com/in/antonio-kalombe-fragoso-26a06b155/]
+- **GitHub:** You're already here!
+
+---
+
+*Always learning, building, and improving.*
 ### 📊 GitHub Stats
 
 ![Profile Stats](https://github-readme-stats.vercel.app/api?username=antonioerdeljac&show_icons=true&theme=dracula)

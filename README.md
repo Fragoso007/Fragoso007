@@ -72,21 +72,6 @@ Designed and configured an enterprise-style network with three departments:
 ![Profile Stats](https://github-readme-stats.vercel.app/api?username=antonioerdeljac&show_icons=true&theme=dracula)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=antonioerdeljac&layout=compact&theme=dracula)
 
-### 🌟 Featured Projects
-
-| Project | Description | Stars | Tech Stack |
-|---------|-------------|-------|------------|
-| [React Mobile Portfolio](https://github.com/antonioerdeljac/react-mobile-portfolio) | Mobile-first portfolio template with smooth animations | ⭐ 1.2k | React, TailwindCSS |
-| [Next.js E-commerce](https://github.com/antonioerdeljac/nextjs-ecommerce) | High-performance e-commerce platform | ⭐ 856 | Next.js, TypeScript |
-| [WordPress Headless CMS](https://github.com/antonioerdeljac/wp-headless) | Modern headless WordPress setup | ⭐ 734 | WordPress, GraphQL |
-
-### 💼 Professional Focus
-
-- 🌐 Mobile-First Development
-- 🚀 Performance Optimization
-- 📱 Responsive Design
-- 🎯 SEO Enhancement
-- 🛠 CMS Architecture
 
 ---
 
@@ -94,17 +79,3 @@ Designed and configured an enterprise-style network with three departments:
 
 ![Activity Graph](https://activity-graph.herokuapp.com/graph?username=antonioerdeljac&theme=dracula)
 
----
-
-<p align="center">
-  <img src="https://visitor-badge.glitch.me/badge?page_id=antonioerdeljac.antonioerdeljac" alt="visitors">
-</p>
-
-```javascript
-const developer = {
-  code: ['JavaScript', 'TypeScript', 'PHP', 'Python'],
-  tools: ['React', 'Next.js', 'Node.js', 'WordPress', 'Drupal'],
-  focus: ['Mobile-First', 'Performance', 'SEO'],
-  challenge: "Making the web faster, one site at a time! 🚀"
-}
-```

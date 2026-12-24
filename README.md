@@ -71,11 +71,3 @@ Designed and configured an enterprise-style network with three departments:
 
 ![Profile Stats](https://github-readme-stats.vercel.app/api?username=antonioerdeljac&show_icons=true&theme=dracula)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=antonioerdeljac&layout=compact&theme=dracula)
-
-
----
-
-### 📈 Activity Graph
-
-![Activity Graph](https://activity-graph.herokuapp.com/graph?username=antonioerdeljac&theme=dracula)
-

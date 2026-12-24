@@ -62,7 +62,6 @@ Designed and configured an enterprise-style network with three departments:
 ## 🤝 Connect With Me
 
 - **LinkedIn:** [https://www.linkedin.com/in/antonio-kalombe-fragoso-26a06b155/]
-- **GitHub:** You're already here!
 
 ---
 
